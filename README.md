@@ -2,9 +2,11 @@
 
 I built this portfolio to bring together my Computer Science and Engineering studies, skills, volunteer experience, and projects. It’s a small overview of the work I’ve done in web development, accessibility, and embedded systems.
 
+[Live portfolio](https://sanjida-hossain.netlify.app)
+
 ## About me
 
-I’m a Computer Science and Engineering student at United International University in Dhaka, with a current CGPA of 3.64. I’m looking for an internship or an entry-level software role. My interests include building web applications and making technology more accessible.
+I’m a Full Stack Developer building web applications for accessibility and community initiatives. I study Computer Science and Engineering at United International University in Dhaka, where my current CGPA is 3.64. I’m looking for an internship or an entry-level software role. My interests include building web applications and making technology more accessible.
 
 ## Projects
 
@@ -29,11 +31,17 @@ I built an interactive React app for browsing technologies and assembling a pers
 **Technologies:** React, Vite, Tailwind CSS  
 [Live project](https://agent-6aa7a0f8c5c59a2b84dc1--dulcet-chaja-4a7ada.netlify.app) · [Source code](https://github.com/hsanjida/DevStack)
 
-### Autonomous Boat
+### PizzaHub
 
-I built an autonomous boat project using Arduino and embedded systems.
+A frontend for finding neighborhood pizzerias and browsing menus in Dhaka.
 
-**Technologies:** Arduino, Embedded Systems
+[Live project](https://pizza-hub-client-mu.vercel.app/) · [Source code](https://github.com/hsanjida/pizza-hub-client)
+
+### Proyash
+
+A frontend for discovering community drives and hosting local initiatives across Bangladesh.
+
+[Live project](https://proyash-client.vercel.app/) · [Source code](https://github.com/hsanjida/proyash-client)
 
 ## Skills
 
