@@ -1,5 +1,4 @@
 import { About } from './components/About';
-import { AmbientBackground } from './components/AmbientBackground';
 import { Contact } from './components/Contact';
 import { Experience } from './components/Experience';
 import { Faq } from './components/Faq';
@@ -18,7 +17,6 @@ export default function App() {
   return (
     <>
       <a href="#main" className="fixed left-4 top-4 z-[70] -translate-y-24 rounded-full bg-brand px-4 py-2 font-semibold text-white focus:translate-y-0">Skip to content</a>
-      <AmbientBackground />
       <ScrollProgress />
       <Navbar />
       <main id="main">
