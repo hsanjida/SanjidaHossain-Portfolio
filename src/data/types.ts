@@ -6,12 +6,13 @@ export interface Project {
   id: string;
   title: string;
   kind: string;
-  status: ProjectStatus;
-  period: string;
+  status?: ProjectStatus;
+  period?: string;
   summary: string;
   highlights: string[];
   stack: string[];
   links: ProjectLink[];
+  image?: { src: string; alt: string; width: number; height: number };
 }
 
 export interface SkillGroup { title: string; items: string[] }
