@@ -4,10 +4,12 @@ import { profile } from '../data/profile';
 import { useActiveSection } from '../hooks/useActiveSection';
 import { Icon } from './ui/Icon';
 
-const ids = profile.nav.map((n) => n.id);
+const ids = profile.nav.filter((n) => !('href' in n)).map((n) => n.id);
 
-export function Navbar() {
-  const active = useActiveSection(ids) || 'top';
+export function Navbar({ page }: { page?: 'certifications' }) {
+  const section = useActiveSection(ids);
+  const active = page || section || 'top';
+  const home = page ? '/' : '';
   const [open, setOpen] = useState(false);
   const reduce = useReducedMotion();
   const toggleRef = useRef<HTMLButtonElement>(null);
@@ -32,7 +34,7 @@ export function Navbar() {
           className="mx-auto flex h-16 max-w-[90rem] items-center justify-between gap-4 px-5 sm:px-8"
         >
           <a
-            href="#top"
+            href={`${home}#top`}
             className="font-serif text-[23px] leading-none tracking-tight text-ink"
             aria-label="Sanjida Hossain, back to top"
           >
@@ -43,8 +45,8 @@ export function Navbar() {
             {profile.nav.map((n) => (
               <li key={n.id}>
                 <a
-                  href={`#${n.id}`}
-                  aria-current={active === n.id ? 'true' : undefined}
+                  href={'href' in n ? n.href : `${home}#${n.id}`}
+                  aria-current={active === n.id ? (page ? 'page' : 'location') : undefined}
                   className={`relative rounded-full px-3.5 py-2 text-[11px] font-medium uppercase tracking-[0.16em] transition-colors ${
                     active === n.id
                       ? 'bg-ink text-paper'
@@ -91,9 +93,9 @@ export function Navbar() {
                 {profile.nav.map((n) => (
                   <li key={n.id}>
                     <a
-                      href={`#${n.id}`}
+                      href={'href' in n ? n.href : `${home}#${n.id}`}
                       onClick={() => setOpen(false)}
-                      aria-current={active === n.id ? 'true' : undefined}
+                      aria-current={active === n.id ? (page ? 'page' : 'location') : undefined}
                       className={`flex min-h-[46px] items-center gap-3 rounded-xl px-4 text-xs font-medium uppercase tracking-[0.15em] ${
                         active === n.id ? 'bg-ink text-paper' : 'text-ink hover:bg-surface2'
                       }`}

@@ -33,6 +33,8 @@ export interface EducationEntry {
   tags: string[];
 }
 
-export interface Stat { label: string; value: number; decimals?: number; suffix?: string }
+export type Stat =
+  | { label: string; value: number; decimals?: number; suffix?: string }
+  | { label: string; value: string; decimals?: never; suffix?: never };
 
 export interface Faq { q: string; a: string }

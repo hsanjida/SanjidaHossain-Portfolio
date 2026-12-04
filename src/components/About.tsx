@@ -18,8 +18,14 @@ export function About() {
                   i > 1 ? 'border-t border-line lg:border-t-0' : ''
                 } ${i === 2 ? 'lg:border-l' : ''}`}
               >
-                <dd className="font-serif text-5xl leading-none tracking-tight text-ink sm:text-6xl">
-                  <Counter value={s.value} decimals={s.decimals} suffix={s.suffix} />
+                <dd className="font-serif leading-none tracking-tight text-ink">
+                  {typeof s.value === 'number' ? (
+                    <span className="text-5xl sm:text-6xl">
+                      <Counter value={s.value} decimals={s.decimals} suffix={s.suffix} />
+                    </span>
+                  ) : (
+                    <span className="text-3xl sm:text-5xl">{s.value}</span>
+                  )}
                 </dd>
                 <dt className="mt-3 text-[11px] font-medium uppercase tracking-[0.16em] text-muted">
                   {s.label}
