@@ -1,4 +1,5 @@
 import { About } from './components/About';
+import { Certifications } from './components/Certifications';
 import { Contact } from './components/Contact';
 import { Experience } from './components/Experience';
 import { Faq } from './components/Faq';
@@ -11,6 +12,8 @@ import { Work } from './components/Work';
 import { ProjectDetails } from './components/ProjectDetails';
 
 export default function App() {
+  if (/^\/certifications\/?$/.test(window.location.pathname)) return <Certifications />;
+
   const projectMatch = window.location.pathname.match(/^\/projects\/([^/]+)\/?$/);
   if (projectMatch) return <ProjectDetails id={decodeURIComponent(projectMatch[1])} />;
 
