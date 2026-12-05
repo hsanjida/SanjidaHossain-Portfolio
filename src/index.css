@@ -144,7 +144,7 @@
 .hero-projects {
   min-height: 10rem;
   padding: 1.25rem;
-  @apply rounded-xl border border-white/15 bg-obsidian/80 backdrop-blur-md;
+  @apply rounded-xl border border-white/15;
 }
 
 .hero-project-track { height: 1px; background: rgba(255, 255, 255, 0.16); }
