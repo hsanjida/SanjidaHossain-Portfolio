@@ -15,11 +15,4 @@ export const education: EducationEntry[] = [
     detail: 'Science group.',
     tags: ['HSC'],
   },
-  {
-    period: '2013 to 2019',
-    title: 'Secondary School Certificate (Science)',
-    place: 'Ideal School and College',
-    detail: 'Science group.',
-    tags: ['SSC'],
-  },
 ];

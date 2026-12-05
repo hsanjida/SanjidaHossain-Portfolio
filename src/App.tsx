@@ -1,6 +1,7 @@
 import { About } from './components/About';
 import { Certifications } from './components/Certifications';
 import { Contact } from './components/Contact';
+import { Education } from './components/Education';
 import { Experience } from './components/Experience';
 import { Faq } from './components/Faq';
 import { Footer } from './components/Footer';
@@ -26,6 +27,7 @@ export default function App() {
         <Hero />
         <About />
         <Experience />
+        <Education />
         <Work />
         <Skills />
         <Faq />

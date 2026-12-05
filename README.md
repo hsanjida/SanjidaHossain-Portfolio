@@ -54,7 +54,6 @@ A frontend for discovering community drives and hosting local initiatives across
 
 - **B.Sc. in Computer Science & Engineering**, United International University, Dhaka — 2022 to present · CGPA 3.64
 - **Higher Secondary School Certificate (Science)**, Ideal School and College — 2019 to 2021
-- **Secondary School Certificate (Science)**, Ideal School and College — 2013 to 2019
 
 ## Volunteering
 

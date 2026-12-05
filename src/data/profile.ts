@@ -26,6 +26,7 @@ export const profile = {
   nav: [
     { id: 'top', label: 'Home', icon: 'home' },
     { id: 'experience', label: 'Experience', icon: 'briefcase' },
+    { id: 'education', label: 'Education', icon: 'layers' },
     { id: 'work', label: 'Work', icon: 'layers' },
     { id: 'certifications', label: 'Certifications', icon: 'star', href: '/certifications' },
     { id: 'skills', label: 'Skills', icon: 'star' },
